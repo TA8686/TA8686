@@ -38,7 +38,9 @@ This is **verified laboratory testing and a public code-review contribution**, n
 
 **[Read the end-to-end engineering case study](https://github.com/TA8686/LuxOS_-witness/blob/main/docs/ANDROID_LINUX_INTEGRATION_2026-12-13.md).** A deployed native Android client now communicates with a Linux-hosted local AI backend through a rootless, authenticated relay. Scoped live acceptance demonstrated indexed historical retrieval, locally executed Llama inference, source excerpts, SHA-256 receipt verification and conversation retention after normal application reopening.
 
-An initial response-contract defect was reproduced, corrected with a one-field source change, regression-tested and deployed with backup and rollback controls. The synthesis remains unverified and truncated; the receipt is not an independent Witness signature. General reliability, device autonomy and commercial readiness remain unverified. This is a functioning client/backend prototype, not completion of LuxOS.
+An initial response-contract defect was reproduced, corrected with a one-field source change, regression-tested and deployed with backup and rollback controls. The synthesis remains unverified and truncated; the receipt is not an independent Witness signature. General reliability, unattended device autonomy and commercial readiness remain unverified. This is a functioning client/backend prototype, not completion of LuxOS.
+
+Later the same day, the client gained a distinct on-device Gemma 2 inference lane. A signed Android update passed four JVM regression suites, was transferred from Linux and installed in place, and retained visible earlier conversations. The native application returned and stored an actual on-device model answer. A compatible recovery build was staged but not installed. Offline CLI inference passed; native offline evidence is partial, and continuous worker supervision and automatic software delivery are still under development. These are operator-directed, AI-assisted engineering results, not claims of production autonomy.
 
 ## Open to opportunities
 
