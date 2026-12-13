@@ -34,6 +34,12 @@ I have begun contributing public, reproducible engineering review to established
 
 This is **verified laboratory testing and a public code-review contribution**, not a claim of an accepted upstream code patch. AI assistance is disclosed and the private LuxOS evidence corpus remains private.
 
+## December 13, 2026 — Working Android-to-Linux AI application
+
+**[Read the end-to-end engineering case study](https://github.com/TA8686/LuxOS_-witness/blob/main/docs/ANDROID_LINUX_INTEGRATION_2026-12-13.md).** A deployed native Android client now communicates with a Linux-hosted local AI backend through a rootless, authenticated relay. Scoped live acceptance demonstrated indexed historical retrieval, locally executed Llama inference, source excerpts, SHA-256 receipt verification and conversation retention after normal application reopening.
+
+An initial response-contract defect was reproduced, corrected with a one-field source change, regression-tested and deployed with backup and rollback controls. The synthesis remains unverified and truncated; the receipt is not an independent Witness signature. General reliability, device autonomy and commercial readiness remain unverified. This is a functioning client/backend prototype, not completion of LuxOS.
+
 ## Open to opportunities
 
 I am interested in **paid employment, contract projects, mentorship, and technical collaboration** involving practical AI integration, Python/Linux automation, quality evaluation, reliability and provenance testing, or software for field-service and small-business workflows.
